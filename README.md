@@ -89,7 +89,7 @@ Cookie Clicker
     <p id="cps">0 cookies per second</p>
     <div id="cookie" role="button" tabindex="0" aria-label="Bake cookies">🍪</div>
     <p>Click to bake cookies!</p>
-    <p>Per click: <span id="power">1</span></p>
+    <p>Per click: <span id="power">0.001</span></p>
     <p id="save-status">Loading save...</p>
   </section>
 
