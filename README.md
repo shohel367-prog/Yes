@@ -89,7 +89,7 @@ Cookie Clicker
     <p id="cps">0 cookies per second</p>
     <div id="cookie" role="button" tabindex="0" aria-label="Bake cookies">🍪</div>
     <p>Click to bake cookies!</p>
-    <p>Per click: <span id="power">0.001</span></p>
+    <p>Per click: <span id="power">1</span></p>
     <p id="save-status">Loading save...</p>
   </section>
 
@@ -143,7 +143,7 @@ function readBigInt(value, fallback) {
 
 let cookies = 0n;
 let totalCookies = 0n;
-let clickPower = 1n;
+let clickPower = 1000n;
 let cps = 0n;
 let totalClicks = 0n;
 let goldenClicks = 0n;
